@@ -43,7 +43,7 @@
 Summary:	PostgreSQL client programs and libraries
 Name:		postgresql
 Version:	19.0
-Release:	%{?beta:0.%{beta}.}1
+Release:	%{?beta:0.%{beta}.}2
 License:	BSD
 Group:		Databases
 URL:		https://www.postgresql.org/ 
